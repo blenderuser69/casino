@@ -103,8 +103,6 @@ document.getElementById("roll").addEventListener("click", () => {
     alert("rolling");
     randomStrictNumber();
 
-    // document.getElementById("slot_1").innerHTML = example;
-    // alert("textcontent");
 
     const slot_1 = document.getElementById("slot_1");
 
@@ -125,7 +123,7 @@ document.getElementById("roll").addEventListener("click", () => {
         if (slotValue == 1) 
         { 
             s.innerHTML = hearts;
-            //alert("found match");
+            
         }
         else if (slotValue == 2)
         {
@@ -163,7 +161,7 @@ document.getElementById("roll").addEventListener("click", () => {
     } 
     else if (value1 === value2 || value2 === value3 || value1 === value3) 
     {
-        // Optional: Check for two matches
+        
         alert("Two matching symbols!");
     } 
     else 
